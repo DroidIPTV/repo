@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="plugin.program.archiv"
-       version="1.1.19"
+       version="1.0.21"
        name="Archiv"
        provider-name="KOVI">
     <requires>
@@ -11,22 +11,25 @@
     <extension point="xbmc.python.pluginsource" library="main.py">
         <provides>executable</provides>
     </extension>
-    <extension point="xbmc.addon.metadata">
-        <summary lang="de">Archiv</summary>
-        <description lang="de">Archiviere deine Favoriten in Addons, Sendern, Apps, Befehlen, Favoriten, Ordnern, Websiten.</description>
-        <disclaimer lang="de">Keine Gewähr.</disclaimer>
+        <extension point="xbmc.addon.metadata">
+        <summary lang="en">Archiv</summary>
+        <description lang="en">Premium sellection of addons from the KOVI Mediacenter archive.[CR][CR]Contact + support:[CR][COLORdeepskyblue]https://t.me/kovimc[/COLOR]][CR]Donation:[CR][COLOR white]https://www.paypal.me/kovimc[/COLOR]</description>
+        <disclaimer lang="en">[COLORred]The creator of the repository is not the creator of the add-ons and is therefore not responsible for its content![/COLOR]</disclaimer>
+		<summary lang="de">Archiv</summary>
+        <description lang="de">Premium-Auswahl an Add-Ons aus dem KOVI Mediacenter-Archiv.[CR][CR]Kontakt + Support:[CR][COLORdeepskyblue]https://t.me/kovimc[/COLOR][CR] Projekt unterstützen:[CR][COLORwhite]https://www.paypal.me/kovimc[/COLOR]</description>
+         <disclaimer lang="de">[COLORred]Der Ersteller des Repository ist nicht der Ersteller der Addons und somit nicht Verantwortlich für dessen Inhalt![/COLOR]</disclaimer>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
     </extension>
     <extension point="kodi.context.item">
         <menu id="kodi.core.main">
-
             <item library="add_item_context.py">
-                <label>zum Archiv hinzufügen</label>
+                <label>[COLORwhite]zum[/COLOR] [COLORdeepskyblue]Archiv[/COLOR] [COLORwhite]hinzufügen [/COLOR]</label>
                 <visible>true</visible>
             </item>
         </menu>
     </extension>
-      <assets>
-    <icon>resources/icon.png</icon>
-  </assets>
 </addon>
-
