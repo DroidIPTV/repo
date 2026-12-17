@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon
   id="pvr.iptvsimple"
-  version="21.13.2"
-  name="[B][COLOR aqua]KOVI[/COLOR][/B] PVR [COLOR white]Client IPTV[/COLOR]"
-  provider-name="KOVI, nightik and Ross Nicholson">
+  version="21.19.0"
+  name="IPTV Simple Client"
+  provider-name="KOVI,nightik and Ross Nicholson">
   <requires>
 <import addon="kodi.binary.global.main" minversion="2.0.0" version="2.0.2"/>
 <import addon="kodi.binary.global.general" minversion="1.0.4" version="1.0.5"/>
@@ -11,7 +11,7 @@
 <import addon="kodi.binary.global.network" minversion="1.0.0" version="1.0.4"/>
 <import addon="kodi.binary.global.tools" minversion="1.0.0" version="1.0.4"/>
 <import addon="kodi.binary.instance.pvr" minversion="8.2.0" version="8.3.0"/>
-    <import addon="inputstream.ffmpegdirect" minversion="21.0.0" optional="true" />
+    
     <import addon="inputstream.adaptive" minversion="21.0.0"/>
     <import addon="inputstream.rtmp" minversion="21.0.0"/>
   </requires>
@@ -19,66 +19,66 @@
     point="kodi.pvrclient"
     library_android="libpvr.iptvsimple.so"/>
   <extension point="xbmc.addon.metadata">
-    <platform>android-aarch64</platform>
+    <platform>android-armv7</platform>
     <license>GPL-2.0-or-later</license>
     <source>https://github.com/kodi-pvr/pvr.iptvsimple</source>
     <forum>https://forum.kodi.tv/forumdisplay.php?fid=215</forum>
     <assets>
       <icon>icon.png</icon>
     </assets>
-    <summary lang="af_ZA">KOVI PVR byvoegsel vir IPTV ondersteuning.</summary>
-    <summary lang="az_AZ">IPTV dəstəyi üçün KOVI PVR əlavəsini yükləyin.[CR]https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="be_BY">PVR-дапаўненне для KOVI для падтрымкі IPTV.</summary>
-    <summary lang="bg_BG">Добавка за ПВР за поддръжка на IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="ca_ES">Complement PVR de KOVI per al suport d&apos;IPTV.</summary>
-    <summary lang="cs_CZ">Doplněk KOVI podpory IPTV PVR.</summary>
-    <summary lang="cy_GB">Ychwanegyn recordydd KOVI ar gyfer cefnogi IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="da_DK">KOVI PVR addon til IPTV support.</summary>
-    <summary lang="de_DE">KOVI PVR-Addon für IPTV-Unterstützung.</summary>
-    <summary lang="el_GR">Πρόσθετο του KOVI για PVR, με υποστήριξη IPTV. Για λεπτομέρειες επισκεφθείτε το: https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="en_AU">KOVI PVR addon for IPTV support. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="en_GB">KOVI PVR addon for IPTV support.</summary>
-    <summary lang="en_NZ">KOVI PVR addon for IPTV support. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="en_US">KOVI PVR addon for IPTV support. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="es_AR">Addon KOVI PVR para soporte IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="es_ES">Complemento PVR de KOVI para compatibilidad con IPTV.</summary>
-    <summary lang="es_MX">Complemento KOVI PVR para soporte de IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="et_EE">KOVI IPTV lisamoodul.</summary>
-    <summary lang="fi_FI">KOVIn tallenninlisäosa IPTV-tuelle. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="fr_CA">Addiciel de numériscope KOVI pour la prise en charge d’IPTV</summary>
+    <summary lang="af_ZA">Kodi PVR byvoegsel vir IPTV ondersteuning. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="az_AZ">IPTV dəstəyi üçün Kodi PVR əlavəsini yükləyin.[CR]https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="be_BY">PVR-дапаўненне для Kodi для падтрымкі IPTV.</summary>
+    <summary lang="bg_BG">Добавка за ПВР за поддръжка на IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="ca_ES">Complement PVR de Kodi per al suport d&apos;IPTV.</summary>
+    <summary lang="cs_CZ">Doplněk Kodi podpory IPTV PVR.</summary>
+    <summary lang="cy_GB">Ychwanegyn recordydd Kodi ar gyfer cefnogi IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="da_DK">Kodi PVR addon til IPTV support.</summary>
+    <summary lang="de_DE">Kodi PVR-Addon für IPTV-Unterstützung.</summary>
+    <summary lang="el_GR">Πρόσθετο του Kodi για PVR, με υποστήριξη IPTV. Για λεπτομέρειες επισκεφθείτε το: https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="en_AU">Kodi PVR addon for IPTV support. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="en_GB">Kodi PVR addon for IPTV support.</summary>
+    <summary lang="en_NZ">Kodi PVR addon for IPTV support. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="en_US">Kodi PVR addon for IPTV support. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="es_AR">Addon Kodi PVR para soporte IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="es_ES">Complemento Kodi PVR para compatibilidad con IPTV.</summary>
+    <summary lang="es_MX">Complemento Kodi PVR para soporte de IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="et_EE">Kodi IPTV lisamoodul.</summary>
+    <summary lang="fi_FI">Kodin tallenninlisäosa IPTV-tuelle. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="fr_CA">Addiciel de numériscope Kodi pour la prise en charge d’IPTV</summary>
     <summary lang="fr_FR">Extension enregistreur vidéo (PVR) pour la gestion IPTV.</summary>
-    <summary lang="gl_ES">Complemento PVR do KOVI de soporte á IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="he_IL">תוסף KOVI PVR עם תמיכה ב-IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="hr_HR">KOVI PVR dodatak za IPTV podršku.</summary>
-    <summary lang="hu_HU">KOVI PVR kiegészítő az IPTV támogatáshoz. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="id_ID">Pengaya PVR KOVI untuk dukungan IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="is_IS">KOVI upptökuviðbót fyrir stuðning við IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="it_IT">Add-on KOVI PVR per il supporto IPTV.</summary>
-    <summary lang="ja_JP">IPTVをサポートするKOVI PVRアドオンです。https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="ko_KR">IPTV 지원을 위한 KOVI PVR 애드온.</summary>
-    <summary lang="lt_LT">KOVI PVR priedas IPTV palaikymui. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="lv_LV">KOVI PVR pielikums IPTV atbalstam. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="mk_MK">KOVI PVR додаток за IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="ms_MY">Tambahan PVR KOVI untuk sokongan IPTV https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="mt_MT">PVR addon ta&apos; KOVI għall-IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="nb_NO">KOVI PVR-tillegg for IPTV-støtte. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="nl_NL">KOVI PVR-add-on voor IPTV-ondersteuning. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="pl_PL">Klient telewizji dla telewizji internetowej. Więcej informacji o dodatku: https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="pt_BR">Addon de PVR no KOVI com suporte a IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="pt_PT">Add-on PVR do KOVI para suporte de IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="ro_RO">Supliment PVR KOVI pentru suport IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="ru_RU">KOVI PVR аддон для поддержки IPTV.</summary>
-    <summary lang="sk_SK">KOVI PVR doplnok umožňujúci IPTV podporu. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="sl_SI">KOVIjev dodatek PVR s podporo za IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="sr_RS">KOVI PVR додатни програм за IPTV подршку. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="sr_RS@latin">KOVI PVR dodatni program za IPTV podršku. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="sv_SE">PVR-tillägg med IPTV-support för KOVI. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="szl">Klijynt telewizyjny dlŏ telewizyje internetowyj. Wiyncyj informacyji ô przidŏwku: https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="tr_TR">IPTV desteği için KOVI PVR eklentisi.</summary>
-    <summary lang="uk_UA">PVR надбудова KOVI для підтримки IPTV. https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
-    <summary lang="zh_CN">支持 IPTV 的 KOVI PVR 插件。</summary>
-    <summary lang="zh_TW">支援IPTV的KOVI PVR附加元件。https://github.com/afedchin/KOVI-addon-iptvsimple/wiki/IPTV-Simple-Home。</summary>
-    <description lang="af_ZA">IPTV Simple PVR kliënt ondersteun M3U speellyste, stroom van lewendige TV vir multisaai / unisaai bronne, luister na radio kanale en EPG.[CR]    [CR]Vir dokumentasie besoek: https://github.com/kodi-pvr/pvr.iptvsimple/blob/Matrix/README.md[CR]    </description>
+    <summary lang="gl_ES">Complemento PVR do Kodi de soporte á IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="he_IL">תוסף Kodi PVR עם תמיכה ב-IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="hr_HR">Kodi PVR dodatak za IPTV podršku.</summary>
+    <summary lang="hu_HU">Kodi PVR kiegészítő az IPTV támogatáshoz. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="id_ID">Pengaya PVR Kodi untuk dukungan IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="is_IS">Kodi upptökuviðbót fyrir stuðning við IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="it_IT">Add-on Kodi PVR per il supporto IPTV.</summary>
+    <summary lang="ja_JP">IPTVをサポートするKodi PVRアドオンです。https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="ko_KR">IPTV 지원을 위한 Kodi PVR 애드온.</summary>
+    <summary lang="lt_LT">Kodi PVR priedas IPTV palaikymui. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="lv_LV">Kodi PVR pielikums IPTV atbalstam. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="mk_MK">Kodi PVR додаток за IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="ms_MY">Tambahan PVR Kodi untuk sokongan IPTV https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="mt_MT">PVR addon ta&apos; Kodi għall-IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="nb_NO">Kodi PVR-tillegg for IPTV-støtte. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="nl_NL">Kodi PVR-add-on voor IPTV-ondersteuning. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="pl_PL">Klient telewizji dla telewizji internetowej. Więcej informacji o dodatku: https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="pt_BR">Addon de PVR no Kodi com suporte a IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="pt_PT">Add-on PVR do Kodi para suporte de IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="ro_RO">Supliment PVR Kodi pentru suport IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="ru_RU">Kodi PVR аддон для поддержки IPTV.</summary>
+    <summary lang="sk_SK">Kodi PVR doplnok umožňujúci IPTV podporu. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="sl_SI">Kodijev dodatek PVR s podporo za IPTV.</summary>
+    <summary lang="sr_RS">Kodi PVR додатни програм за IPTV подршку. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="sr_RS@latin">Kodi PVR dodatni program za IPTV podršku. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="sv_SE">PVR-tillägg med IPTV-support för Kodi. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="szl">Klijynt telewizyjny dlŏ telewizyje internetowyj. Wiyncyj informacyji ô przidŏwku: https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="tr_TR">IPTV desteği için Kodi PVR eklentisi.</summary>
+    <summary lang="uk_UA">PVR надбудова Kodi для підтримки IPTV. https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home</summary>
+    <summary lang="zh_CN">支持 IPTV 的 Kodi PVR 插件。</summary>
+    <summary lang="zh_TW">支援IPTV的Kodi PVR附加元件。https://github.com/afedchin/Kodi-addon-iptvsimple/wiki/IPTV-Simple-Home。</summary>
+    <description lang="af_ZA">IPTV Simple PVR kliënt ondersteun M3U speellyste, stroom van lewendige TV vir multisaai / unisaai bronne, luister na radio kanale en EPG.</description>
     <description lang="be_BY">IPTV Simple PVR Client падтрымлівае спісы прайгравання m3u, струменевае вяшчанне з аднаканальных і шматканальных крыніц, радыё і тэлегід.[CR]    [CR]Для прагляду дакументацыі наведайце: https://github.com/kodi-pvr/pvr.iptvsimple/blob/Matrix/README.md[CR]    </description>
     <description lang="bg_BG">Прост клиент за ПВР за телевизия по Интернет. Поддържа списъци за възпроизвеждане във формат „m3u“, поточно предавана телевизия от източници с излъчване мултикаст и уникаст, слушане на радио канали и електронен програмен справочник.</description>
     <description lang="ca_ES">Client senzill per a IPTV PVR compatible amb les llistes de reproducció m3u, transmissions en línia de TV en directe per als orígens difusió única o múltiple, escolta d&apos;emissores de ràdio i guia electrònica de programació (EPG);    </description>
@@ -119,7 +119,7 @@
     <description lang="ro_RO">PVR Client IPTV suporta liste m3u, redare TV în direct pentru surse de multicast/unicast, ascultare canale radio si EPG.</description>
     <description lang="ru_RU">IPTV Simple PVR поддерживает просмотр потокового ТВ для юникаст/мультикаст источников, прослушивание радиоканалов и работу с телегидом.[CR]    [CR]Для документации посетите: https://github.com/kodi-pvr/pvr.iptvsimple/blob/Matrix/README.md[CR]    </description>
     <description lang="sk_SK">Jednoduchý PVR klient IPTV podporuje mp3 zoznamy súborov, streamovanie živého televízneho vysielania ako multicast/unicast zdroje, počúvanie rozhlasových kanálov a EPG.[CR]    [CR]Pre dokumentáciu navštívte: https://github.com/kodi-pvr/pvr.iptvsimple/blob/Matrix/README.md[CR]    </description>
-    <description lang="sl_SI">IPTV Simple odjemalec PVR podpira sezname m3u, pretakanja TV v živo za vire multicast/unicast, poslušenje radijskih postaj in EPG.</description>
+    <description lang="sl_SI">IPTV Simple PVR Client podpira sezname predvajanja m3u, pretakanje TV v živo za multicast/unicast vire, poslušanje radijskih kanalov in EPG.[CR] [CR]Za dokumentacijo obiščite: https://github.com/kodi-pvr/pvr.iptvsimple /blob/Matrix/README.md[CR]    </description>
     <description lang="sr_RS">IPTV Једноставан PVR Клијент подржава m3u листе за репродукцију, стримовање ТВ Уживо за multicast/unicast изворе, слушање Радио канала и EPG.</description>
     <description lang="sr_RS@latin">IPTV Jednostavan PVR Klijent podržava m3u liste za reprodukciju, strimovanje TV Uživo za multicast/unicast izvore, slušanje Radio kanala i EPG.</description>
     <description lang="sv_SE">IPTV Simple PVR Client stöder m3u-spellistor, strömmande Live-TV för multicast/unicast-källor, radiolyssning och EPG.</description>
